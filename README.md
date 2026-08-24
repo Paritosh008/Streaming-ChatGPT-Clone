@@ -4,10 +4,6 @@ A full-stack **ChatGPT-style streaming application** built with **Next.js 16, Re
 
 The project focuses on the core engineering behind a modern AI chat application: authenticated users, persistent conversations, database-backed message history, real-time token streaming, conversation management, and a responsive chat interface.
 
-> **Project name:** ChaiGPT / Streaming ChatGPT Clone
-
----
-
 ## 🚀 Why This Project?
 
 This project is more than a static ChatGPT UI. It demonstrates how an AI chat product can be structured from the browser to the AI model and database.
